@@ -1,0 +1,38 @@
+// Language toggle
+document.addEventListener("DOMContentLoaded", () => {
+  const langBtn = document.getElementById("langToggle");
+  if (!langBtn) return;
+
+  let currentLang = "en";
+  langBtn.addEventListener("click", () => {
+    currentLang = currentLang === "en" ? "ta" : "en";
+    document.querySelectorAll("[data-en]").forEach(el => {
+      el.textContent = el.getAttribute(`data-${currentLang}`);
+    });
+    langBtn.textContent = currentLang === "en" ? "தமிழ்" : "English";
+  });
+});
+
+// Preview display
+function showPreview() {
+  const title = document.getElementById("title").value;
+  const desc = document.getElementById("desc").value;
+  const location = document.getElementById("location").value;
+  const category = Array.from(document.getElementById("category").selectedOptions)
+    .map(opt => opt.value).join(", ");
+  const photo = document.getElementById("photo").files[0];
+  
+  document.getElementById("previewTitle").textContent = title;
+  document.getElementById("previewDesc").textContent = desc;
+  document.getElementById("previewLocation").textContent = location;
+  document.getElementById("previewCategory").textContent = category;
+
+  if (photo) {
+    const reader = new FileReader();
+    reader.onload = e => {
+      document.getElementById("previewImage").src = e.target.result;
+    };
+    reader.readAsDataURL(photo);
+  }
+  document.getElementById("previewSection").style.display = "block";
+}

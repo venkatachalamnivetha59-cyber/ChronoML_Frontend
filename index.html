@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>ChronoML Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 id="title">🌍 ChronoML Civic Issue Reporting System</h1>
+
+    <div class="lang-toggle">
+      <button onclick="setLanguage('en')" class="lang-btn">English</button>
+      <button onclick="setLanguage('ta')" class="lang-btn">தமிழ்</button>
+    </div>
+
+    <h3 id="chooseRole">Choose your role:</h3>
+
+    <div class="button-group">
+      <button onclick="window.location.href='user-login.html'" class="role-btn">👤 User Login</button>
+      <button onclick="window.location.href='admin-login.html'" class="role-btn">🧠 Admin Login</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

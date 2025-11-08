@@ -1,0 +1,107 @@
+:root {
+  --primary: #ff6b6b;
+  --secondary: #4ecdc4;
+  --bg: #fff6f6;
+  --text-dark: #333;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--bg);
+  color: var(--text-dark);
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.container, .login-container, .dashboard-container {
+  margin: 5% auto;
+  padding: 40px;
+  width: 90%;
+  max-width: 500px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+  color: var(--primary);
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--secondary);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  margin: 10px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover { background: var(--primary); }
+
+.logout {
+  display: inline-block;
+  margin-top: 20px;
+  color: var(--primary);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+  color: #444;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.lang-btn {
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 15px;
+  margin-top: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.preview-card {
+  background: #fdf3f3;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin-top: 30px;
+  text-align: left;
+}
+
+.preview-item { margin-bottom: 15px; }
+.preview-item strong { color: var(--primary); }
+.preview-item p {
+  background: #fff;
+  padding: 8px 12px;
+  border-radius: 10px;
+}
+#previewImage {
+  max-width: 100%;
+  border-radius: 12px;
+  margin-top: 10px;
+}

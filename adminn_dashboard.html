@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard - ChronoML</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="dashboard-container">
+    <h2 data-en="Admin Dashboard" data-ta="நிர்வாகி கட்டுப்பாட்டு பலகை">
+      Admin Dashboard
+    </h2>
+
+    <!-- Issues Table -->
+    <div class="issues-section">
+      <h3 data-en="Submitted Issues" data-ta="சமர்ப்பிக்கப்பட்ட பிரச்சனைகள்">
+        Submitted Issues
+      </h3>
+
+      <table class="issues-table">
+        <thead>
+          <tr>
+            <th data-en="Title" data-ta="தலைப்பு">Title</th>
+            <th data-en="Category" data-ta="வகை">Category</th>
+            <th data-en="Urgency" data-ta="அவசரம்">Urgency</th>
+            <th data-en="Location" data-ta="இடம்">Location</th>
+            <th data-en="Status" data-ta="நிலை">Status</th>
+          </tr>
+        </thead>
+        <tbody id="issueList">
+          <!-- Data will be added dynamically when backend connects -->
+          <tr>
+            <td colspan="5" style="text-align:center; color:#999;" 
+                data-en="No issues submitted yet" 
+                data-ta="இன்னும் பிரச்சனைகள் சமர்ப்பிக்கப்படவில்லை">
+                No issues submitted yet
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Admin actions -->
+    <div class="admin-actions">
+      <label data-en="Update Issue Status" data-ta="பிரச்சனை நிலையை புதுப்பிக்கவும்">
+        Update Issue Status
+      </label>
+      <input type="text" id="issueTitle" placeholder="Enter Issue Title">
+      <select id="statusSelect">
+        <option data-en="Pending" data-ta="நிலுவையில்">Pending</option>
+        <option data-en="Resolved" data-ta="தீர்க்கப்பட்டது">Resolved</option>
+      </select>
+      <button class="btn">Update Status</button>
+    </div>
+
+    <a href="index.html" class="logout">Logout</a>
+    <button id="langToggle" class="lang-btn">தமிழ்</button>
+  </div>
+</body>
+</html>

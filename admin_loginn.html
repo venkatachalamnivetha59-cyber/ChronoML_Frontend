@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Admin Login - ChronoML</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="login-container">
+    <div class="lang-toggle">
+      <button onclick="setLanguage('en')" class="lang-btn">English</button>
+      <button onclick="setLanguage('ta')" class="lang-btn">தமிழ்</button>
+    </div>
+
+    <h2 id="adminLoginTitle">🧠 Admin Login</h2>
+
+    <input type="text" id="adminName" placeholder="Enter Admin Name">
+    <input type="email" id="adminEmail" placeholder="Enter Email">
+    <input type="password" id="adminPassword" placeholder="Enter Password">
+
+    <button onclick="loginAdmin()" id="adminLoginBtn">Login</button>
+    <p id="msg" class="msg"></p>
+
+    <button onclick="window.location.href='index.html'" class="back-btn" id="backBtn2">⬅️ Back</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

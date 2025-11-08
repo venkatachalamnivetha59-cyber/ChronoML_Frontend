@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Dashboard - ChronoML</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="dashboard-container">
+    <h2 data-en="Report a Civic Issue" data-ta="பொது பிரச்சனை ஒன்றை தெரிவிக்கவும்">Report a Civic Issue</h2>
+
+    <form id="issueForm">
+      <label data-en="Title" data-ta="தலைப்பு">Title</label>
+      <input type="text" id="title" required>
+
+      <label data-en="Select Category" data-ta="வகையை தேர்ந்தெடுக்கவும்">Select Category</label>
+      <select id="category" multiple>
+        <option>Road</option>
+        <option>Water</option>
+        <option>Garbage</option>
+        <option>Electricity</option>
+        <option>Public Safety</option>
+      </select>
+
+      <label data-en="Describe the Issue" data-ta="பிரச்சனையை விவரிக்கவும்">Describe the Issue</label>
+      <textarea id="desc" rows="3" required></textarea>
+
+      <label data-en="Location (Manual Entry)" data-ta="இடம் (கைமுறை)">Location (Manual Entry)</label>
+      <input type="text" id="location" required>
+
+      <label data-en="Upload Photo" data-ta="புகைப்படத்தை பதிவேற்றவும்">Upload Photo</label>
+      <input type="file" id="photo" accept="image/*">
+
+      <button type="button" class="btn" onclick="showPreview()">Submit Issue</button>
+      <a href="index.html" class="logout">Logout</a>
+    </form>
+
+    <div id="previewSection" class="preview-card" style="display:none;">
+      <h3>🖼️ Issue Preview</h3>
+      <div class="preview-item"><strong>Title:</strong><p id="previewTitle"></p></div>
+      <div class="preview-item"><strong>Categories:</strong><p id="previewCategory"></p></div>
+      <div class="preview-item"><strong>Description:</strong><p id="previewDesc"></p></div>
+      <div class="preview-item"><strong>Location:</strong><p id="previewLocation"></p></div>
+      <div class="preview-item"><strong>Photo:</strong><img id="previewImage" src=""></div>
+    </div>
+
+    <button id="langToggle" class="lang-btn">தமிழ்</button>
+  </div>
+</body>
+</html>
